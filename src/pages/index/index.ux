@@ -56,6 +56,7 @@ import file from "@system.file" // 文件操作
 import {showToast} from "@system.prompt" // 提示信息
 import interconnect from "@system.interconnect" // 网络连接
 import WeatherUtils from "../../common/weather-utils.js"
+import weather from "../../common/weather.json"
 
 export default {
   // 页面私有数据
